@@ -60,7 +60,7 @@ in this repository.
 <div align="center">
   <img src=".assets/125.png" alt="ft_resume grade" width="220px" />
   <br/>
-  <sup><i>Validated in December 2026 · Individual project</i></sup>
+  <sup><i>Validated on December 10, 2026 · Individual project</i></sup>
 </div>
 
 <img src=".assets/divider.png" width="100%" alt="" />
